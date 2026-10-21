@@ -1,9 +1,9 @@
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
-import {BrowserRouter} from 'react-router-dom'
+import {BrowserRouter} from 'react-router-dom' //helps browser understand urls 
 import { ClerkProvider } from '@clerk/clerk-react'
-import { AppProvider } from './context/AppContext.jsx'
+import { AppProvider } from './context/AppContext.jsx' //helps provide global state and functions to entire app
 
 const PUBLISHABLE_KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY
 

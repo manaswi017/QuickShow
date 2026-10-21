@@ -52,7 +52,8 @@ const App = () => {
           <Route path='list-bookings' element={<ListBookings/>}></Route>
         </Route>
       </Routes>
-      {!isAdminRoute && <Footer/>}
+      {/* show navbar only when you are not on an admin route */}
+      {!isAdminRoute && <Footer/>}  
     </>
   )
 }
